@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DSH 工程模式 · 新时代的完全免费的工程Agent</title>
+  <meta name="description" content="DSH 工程模式是面向 SolidWorks 和 AutoCAD 的免费开源 DeepSeek Harness 插件。了解专家卡分析、协作建模、物理校核和工程图交付。">
+  <link rel="icon" href="media/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .5a11.8 11.8 0 0 0-3.73 23c.59.11.8-.26.8-.57v-2.21c-3.28.72-3.97-1.39-3.97-1.39-.54-1.36-1.31-1.72-1.31-1.72-1.07-.74.08-.72.08-.72 1.19.08 1.81 1.22 1.81 1.22 1.05 1.81 2.76 1.28 3.43.98.1-.76.41-1.28.75-1.57-2.62-.3-5.38-1.31-5.38-5.84 0-1.29.46-2.35 1.21-3.17-.12-.3-.52-1.5.12-3.13 0 0 .99-.32 3.25 1.21a11.3 11.3 0 0 1 5.92 0c2.25-1.53 3.25-1.21 3.25-1.21.64 1.63.24 2.83.12 3.13.75.82 1.2 1.88 1.2 3.17 0 4.54-2.76 5.54-5.39 5.83.42.37.8 1.09.8 2.2v3.22c0 .31.21.69.81.57A11.8 11.8 0 0 0 12 .5Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 20V12l9-5M3 7l9 5"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="email" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+  </svg>
+  <header>
+    <div class="bar wrap">
+      <a href="#home" class="brand"><img width="34" height="37" src="media/logo.svg" alt=""><strong>DSH</strong>工程模式</a>
+      <nav aria-label="主导航" id="navigation">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#analysis">需求分析</a>
+        <a href="#modeling">三维建模</a>
+        <a href="#physics">物理校核</a>
+        <a href="#drawing">工程出图</a>
+        <a href="#contact">联系作者</a>
+      </nav>
+      <div class="tools">
+        <a href="https://github.com/fyjgtddco/DSH-SW-and-CAD" target="_blank" rel="noopener" aria-label="GitHub 项目主页"><svg><use href="#github"/></svg><span>GitHub</span><svg class="small"><use href="#arrow"/></svg></a>
+        <button class="menu" aria-label="导航菜单" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div class="intro">
+        <h1>新时代的<span>完全免费</span>的<b>工程Agent</b></h1>
+        <p>面向 SolidWorks 与 AutoCAD 的 DeepSeek Harness 插件，从需求分析到建模、校核与出图。</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/fyjgtddco/DSH-SW-and-CAD/releases" target="_blank" rel="noopener"><svg><use href="#down"/></svg>免费下载</a>
+          <a class="button" href="https://github.com/fyjgtddco/DSH-SW-and-CAD" target="_blank" rel="noopener"><svg><use href="#github"/></svg>项目主页<svg class="small"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+
+      <figure class="assembly">
+        <div class="model" role="img" aria-label="齿轮传动组件爆炸视图">
+          <div class="shadow"></div>
+          <img class="shaft" src="media/shaft.webp" alt="">
+          <img class="cap" src="media/cap.webp" alt="">
+          <img class="housing" src="media/housing.webp" alt="">
+          <img class="pinion" src="media/pinion.webp" alt="">
+          <img class="gear" src="media/gear.webp" alt="" fetchpriority="high">
+          <img class="spacer" src="media/spacer.webp" alt="">
+          <img class="bearing" src="media/bearing.webp" alt="">
+          <svg class="labels" viewBox="0 0 1800 650" aria-hidden="true">
+            <g><path d="M217 420 132 335H28"/><circle cx="217" cy="420" r="6"/><text x="28" y="316">传动轴</text></g>
+            <g><path d="M485 319 402 220H295"/><circle cx="485" cy="319" r="6"/><text x="295" y="201">滚动轴承</text></g>
+            <g><path d="M978 480 1082 584H1195"/><circle cx="978" cy="480" r="6"/><text x="1105" y="565">斜齿轮</text></g>
+            <g><path d="M1456 327 1550 435H1652"/><circle cx="1456" cy="327" r="6"/><text x="1570" y="416">法兰座</text></g>
+          </svg>
+        </div>
+        <figcaption class="switch" role="group" aria-label="切换齿轮传动组件视图">
+          <button aria-pressed="true" data-view="exploded"><svg><use href="#layers"/></svg>爆炸视图</button>
+          <button aria-pressed="false" data-view="assembled"><svg><use href="#cube"/></svg>装配视图</button>
+        </figcaption>
+      </figure>
+      <svg class="axes" viewBox="0 0 86 82" aria-hidden="true">
+        <path d="M39 17v34l30 13M39 51 13 67" stroke-width="1.5"/><path d="m36 21 3-6 3 6m22 37 6 6-8 1M21 67l-9 1 5-7" fill="currentColor" stroke="none"/>
+        <circle cx="39" cy="51" r="2.5" fill="currentColor"/><text x="35" y="11">Z</text><text x="73" y="71">X</text><text x="2" y="77">Y</text>
+      </svg>
+      <a class="explore" href="#analysis" aria-label="向下查看需求分析"><span>向下探索</span><svg viewBox="0 0 24 24"><path d="M12 3v18M5 14l7 7 7-7"/></svg></a>
+    </section>
+    <section id="analysis" class="feature">
+      <div class="wrap spread">
+        <div class="copy-block">
+          <p class="kicker">01 <span></span> 需求分析</p>
+          <h2>用专家卡梳理<br>关键设计参数</h2>
+          <p class="lead">复杂装配开始前，Agent 按设备类型匹配专家卡，逐项分析设计问题。遇到缺失的参数就向你提问，方案经独立复核后，由你批准建模。</p>
+          <p class="hint">选择一个设计对象，看看对应的专家卡。</p>
+          <div class="options" role="group" aria-label="选择设计对象">
+            <button aria-pressed="true">传动轴</button>
+            <button aria-pressed="false">O 形圈</button>
+            <button aria-pressed="false">减速器</button>
+          </div>
+        </div>
+        <div class="sheet" aria-live="polite">
+          <svg class="card-icon" aria-hidden="true"><use href="#layers"/></svg>
+          <article>
+            <small>V3-L02-002</small>
+            <h3>传动轴的直径够不够？</h3>
+            <h4>需要确认</h4>
+            <p>载荷大小、方向和作用点，轴承位置、轴上的孔槽，以及材料和许用弯曲应力。</p>
+            <h4>分析方法</h4>
+            <p>先计算支承反力，再分段求弯矩和扭矩。找出受力最不利的截面，估算最小轴径。重要轴还需单独校核疲劳、静强度和刚度。</p>
+          </article>
+          <article hidden>
+            <small>V3-U02-002</small>
+            <h3>O 形圈要适应哪些工况？</h3>
+            <h4>需要确认</h4>
+            <p>密封介质、两侧压力、温度变化、运动方式和速度，以及轴孔尺寸、安装方向和允许泄漏量。</p>
+            <h4>分析方法</h4>
+            <p>区分静止、往复或旋转工况，结合压差方向与安装空间筛选密封方案。核对胶料与介质的相容性，列出泄漏和寿命验证项。</p>
+          </article>
+          <article hidden>
+            <small>V6-Q2-R01</small>
+            <h3>减速器怎样布置供油口？</h3>
+            <h4>需要确认</h4>
+            <p>传动箱的安装姿态、旋转件和轴承的位置、运行速度、负载，以及供油和维护所需的空间。</p>
+            <h4>分析方法</h4>
+            <p>比较油浴、飞溅和喷油方案。逐一核对不同姿态下的油面高度，检查供油和回油路径、密封条件，以及换油时能否接近放油口。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="modeling" class="feature">
+      <div class="wrap spread reverse">
+        <div class="copy-block">
+          <p class="kicker">02 <span></span> 三维建模</p>
+          <h2>用 SolidWorks <br>建模与装配</h2>
+          <p class="lead">工程模式可以驱动 Windows 上的 SolidWorks。描述一个零件、一套机构，或上传参考图，Agent 会按任务选择建模方式。</p>
+          <div class="options" role="group" aria-label="选择建模任务">
+            <button aria-pressed="true">单个零件</button>
+            <button aria-pressed="false">多件装配</button>
+            <button aria-pressed="false">看图重建</button>
+          </div>
+          <div class="answers" aria-live="polite">
+            <p>给出齿轮的模数、齿数和齿宽等参数，Agent 直接建立零件，并检查模型尺寸。</p>
+            <p hidden>你批准方案后，子代理按模块分工建模。零件完成后合并总装，再检查配合关系和装配干涉。</p>
+            <p hidden>上传照片或截图，Agent 会提取可辨认的轮廓与尺寸。补齐图片中无法确认的参数后，再重建三维零件。</p>
+          </div>
+        </div>
+        <figure class="visual parts">
+          <img src="media/gear.webp" alt="斜齿轮模型示意">
+          <img src="media/assembled.webp" hidden alt="齿轮传动组件装配示意">
+          <div hidden class="rebuild"><svg role="img" aria-label="法兰参考图" viewBox="18 56 484 294"><use href="#flange-views"/></svg><span>→</span><img src="media/housing.webp" alt="法兰座三维示意"></div>
+          <figcaption>建模示意</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="physics" class="feature">
+      <div class="wrap spread">
+        <div class="copy-block">
+          <p class="kicker">03 <span></span> 物理校核</p>
+          <h2>载荷变大，<br>零件会怎样？</h2>
+          <p class="lead">工程模式结合材料、几何尺寸和载荷做有限元分析，计算应力与位移。对承受反复载荷的零件，还可以校核疲劳寿命。</p>
+          <p class="hint">试着改变这根悬臂梁自由端的载荷，观察最大等效应力和位移的变化。</p>
+          <div class="options" role="group" aria-label="悬臂梁自由端载荷">
+            <button aria-pressed="false" data-force="500">500 N</button>
+            <button aria-pressed="true" data-force="1000">1000 N</button>
+            <button aria-pressed="false" data-force="1500">1500 N</button>
+          </div>
+        </div>
+        <figure class="sheet simulation">
+          <h3>悬臂梁 · 等效应力</h3>
+          <img src="media/beam-1000.svg" width="600" height="280" alt="左端固定、右端受向下载荷的悬臂梁有限元分析图">
+          <div class="scale"><span>0</span><span>120 MPa</span></div>
+          <div class="readings" aria-live="polite">
+            <div>最大等效应力<strong>71.48 MPa</strong></div>
+            <div>最大位移<strong>0.237 mm</strong></div>
+          </div>
+          <figcaption>插件内置二维求解器算例 · 梁长 200 mm，截面 40 × 10 mm，变形放大 100 倍。仅用于演示。</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="drawing" class="feature">
+      <div class="wrap spread reverse">
+        <div class="copy-block">
+          <p class="kicker">04 <span></span> 工程出图</p>
+          <h2>从三维模型<br>生成工程图</h2>
+          <p class="lead">从 SolidWorks 零件生成工程视图，按需要导出图纸。接入 AutoCAD 后，Agent 还能读取图纸实体，检查图层、线型和尺寸标注。</p>
+          <dl>
+            <div><dt>DWG</dt><dd>在 AutoCAD 里继续编辑图纸</dd></div>
+            <div><dt>DXF</dt><dd>交换图纸数据，进行几何校验</dd></div>
+            <div><dt>PDF</dt><dd>分享、审阅或打印工程图</dd></div>
+          </dl>
+        </div>
+        <figure class="sheet print">
+          <svg role="img" aria-label="法兰盘的主视图与剖视图" viewBox="0 0 600 436" fill="none" stroke="#302722" stroke-width="1.9">
+            <defs>
+              <g id="hole">
+                <circle cx="0" cy="-89" r="8"/>
+                <path d="M0-74v-30m-15 15h30" stroke-width=".8"/>
+              </g>
+              <pattern id="section" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 0l7 7" stroke-width=".9"/></pattern>
+              <marker id="dimension-arrow" markerWidth="8" markerHeight="6" orient="auto-start-reverse" refX="8" refY="3"><path d="M0 0 8 3 0 6" stroke="none" fill="#983e2a"/></marker>
+            </defs>
+            <path d="M1 1h598v434H1z" stroke-width="1"/>
+            <g id="flange-views">
+              <g transform="translate(169 201)">
+                <circle r="110"/><circle r="69"/><circle r="41"/>
+                <g stroke-width=".9" stroke-dasharray="15 4 2 4"><circle r="89"/><path d="M-129 0h258M0-130v260"/></g>
+                <use href="#hole"/><use href="#hole" transform="rotate(45)"/>
+                <use href="#hole" transform="rotate(90)"/><use href="#hole" transform="rotate(135)"/>
+                <use href="#hole" transform="rotate(180)"/><use href="#hole" transform="rotate(225)"/>
+                <use href="#hole" transform="rotate(270)"/><use href="#hole" transform="rotate(315)"/>
+              </g>
+              <path fill="url(#section)" d="M387 91h28v13h-28zM387 120h28v12h46v28h-74zM387 311h28v-13h-28zM387 282h28v-12h46v-28h-74z"/>
+              <path d="M361 201h133M370 112h67M370 290h67" stroke-dasharray="18 4 2 4" stroke-width=".9"/>
+            </g>
+            <g id="dimensions">
+              <g stroke="#983e2a" stroke-width="1.2">
+                <path d="M59 213v155M279 213v155M387 84V43M415 84V43M461 276v90M387 318v48M470 160h70M470 242h70"/>
+                <g marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)">
+                  <path d="M59 353H279M387 67h28M387 352h74M524 160v82"/>
+                </g>
+                <path d="m237 135 64-68h49" marker-start="url(#dimension-arrow)"/>
+              </g>
+              <g font-family="Arial,sans-serif" fill="#983e2a" font-size="16" text-anchor="middle" stroke="none">
+                <text x="169" y="345">Ø110</text><text x="315" y="59">8 × Ø8</text>
+                <text x="401" y="59">14</text><text x="424" y="344">37</text><text transform="translate(516 201) rotate(-90)">Ø41</text>
+              </g>
+            </g>
+            <path stroke-width="1" d="M1 390h598m-175 0v45m86-45v45"/>
+            <g font-family="monospace" font-size="16" fill="#302722" stroke="none">
+              <text x="20" y="418">DSH   /   FLANGE</text><text x="455" y="418">mm</text><text x="540" y="418">A4</text>
+            </g>
+          </svg>
+          <figcaption>法兰盘 · 工程图示意
+            <button class="dimensions" aria-pressed="true">尺寸标注</button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="contact-body">
+        <p class="kicker">联系作者</p>
+        <h2>一起聊聊工程设计</h2>
+        <p class="lead">欢迎分享你用 DSH 工程模式完成的设计，或聊聊使用中遇到的问题。</p>
+        <div class="links">
+          <div>
+            <a href="mailto:639424706@qq.com"><svg><use href="#email"/></svg>639424706@qq.com</a>
+            <button class="copy" aria-label="复制邮箱地址"><svg><use href="#copy"/></svg></button>
+          </div>
+          <a href="https://github.com/fyjgtddco" target="_blank" rel="noopener"><svg><use href="#github"/></svg>github.com/fyjgtddco<svg><use href="#arrow"/></svg></a>
+        </div>
+        <div class="status" role="status"></div>
+      </div>
+      <footer class="wrap">
+        <span>DSH 工程模式  ·  MIT License</span>
+        <a href="#home">返回顶部 ↑</a>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

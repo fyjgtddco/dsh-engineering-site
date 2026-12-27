@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 660" fill="none" stroke="#b99483" stroke-width="1">
+  <defs>
+    <g id="wheel">
+      <circle r="208"/><circle r="196"/><circle r="126"/><circle r="116"/><circle r="74"/><circle r="62"/>
+      <g stroke-dasharray="24 6 4 6"><path d="M-280 0h560M0-280v560"/><circle r="162"/></g>
+      <g id="holes"><circle cx="162" r="18"/><circle cx="-162" r="18"/><circle cy="162" r="18"/><circle cy="-162" r="18"/></g>
+      <use href="#holes" transform="rotate(45)"/>
+    </g>
+    <linearGradient id="fade"><stop stop-color="white"/><stop offset=".29" stop-color="black"/><stop offset=".73" stop-color="black"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="edges"><path fill="url(#fade)" stroke="none" d="M0 0h1600v660H0z"/></mask>
+  </defs>
+  <g mask="url(#edges)">
+    <use href="#wheel" transform="translate(20 318) scale(1.14)"/>
+    <path d="M13 81h303M13 555h303M301 81v474M252 311V30m-223 16h254m-9 148h123l20 20M93 403l93 114h187M1600 94h-309m293 403h-260v-66h-80m0-8v52M1370 611h214"/>
+    <use href="#wheel" transform="translate(1590 388) rotate(30) scale(1.23)"/>
+    <path d="M1300 143h300m-230 8V35m0 22h230m-46-28v540M1252 322h348m-276-39V99m65 83-110 119h-55m165-37h211m-69-182V42"/>
+    <path stroke-width="2" d="M212 148h16m-8-8v16m71 360h20m-10-10v20m116-192h16m-8-8v16m878 205h18m-9-9v18m120-391h16m-8-8v16m-97 222h16m-8-8v16"/>
+    <g font-size="15" font-family="monospace" fill="#956855" stroke="none">
+      <text x="55" y="40">Ø 120</text><text x="1478" y="50">Ø 84</text><text x="1389" y="605">R 32</text>
+    </g>
+  </g>
+</svg>
